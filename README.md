@@ -1,6 +1,6 @@
 # Statistics and Probability
 
-# Customer Analytics and Statistical Data Analysis Using Python
+## Customer Analytics and Statistical Data Analysis Using Python
 
 project pitch video(YouTube) link--> https://youtu.be/-JMdaD9yuL0
 
