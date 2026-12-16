@@ -1,7 +1,8 @@
 # Statistics and Probability
-# project pitch video(YouTube) link--> https://youtu.be/-JMdaD9yuL0
 
 # Customer Analytics and Statistical Data Analysis Using Python
+
+project pitch video(YouTube) link--> https://youtu.be/-JMdaD9yuL0
 
 ## About the Project
 
